@@ -1,6 +1,6 @@
 # Welcome to the First_Java_Helloworld wiki!
 
-How to test simple java program github project using docker and travis ci without maven.
+This wiki is about how to test simple java program github project using docker and travis ci without maven.
 
 First create a repository in github and add .java program.
 
