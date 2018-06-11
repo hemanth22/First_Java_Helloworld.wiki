@@ -24,7 +24,7 @@ After creating java program
 ![Imgbb discontinued service](https://image.ibb.co/jKwrTT/Travis_Enable_Repo.png)
 
 
-and create YAML file for Travis CI as below and commit in github repo then travis ci will automatically detects new commits and <br />run's the test as mentioned below.
+and create YAML file for Travis CI as below and commit in github repo then travis ci will automatically detects new commits and run's the test as mentioned below.
 
 # .travis.yml
 
