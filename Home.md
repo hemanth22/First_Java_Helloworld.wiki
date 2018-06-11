@@ -2,17 +2,6 @@
 
 How to test simple java program github project using docker and travis ci without maven.
 
-### For example i have create a repository in github to test the java program.
-
-.
-|-- HelloWorld.java # Java program
-|-- LICENSE # License
-|-- README.md # README file
-|-- TravisCI.png # Travis logo
-|-- .travis.yml # Travis YAML Script
-
-0 directories, 5 files
-
 First create a repository in github and add .java program.
 
 For example i have created a HelloWorld java program.
