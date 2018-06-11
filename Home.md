@@ -24,7 +24,7 @@ After creating java program
 
 
 
-and create YAML file for Travis CI as below
+and create YAML file for Travis CI as below and commit in github repo then travis ci will automatically detects new commits and run the test script as below.
 
 # .travis.yml
 
