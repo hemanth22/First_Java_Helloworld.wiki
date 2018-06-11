@@ -21,10 +21,10 @@ After creating java program
 1. Visit [https://travis-ci.org](https://travis-ci.org) and sign up with github account.
 1. After creating travis ci accounting using github account go to profile and click on sync account, this will Synchronise GitHub projects to Travis Ci account.
 1. After Synchronising account enable the project in travis ci as shown image below
+![Imgbb discontinued service](https://image.ibb.co/jKwrTT/Travis_Enable_Repo.png)
 
 
-
-and create YAML file for Travis CI as below and commit in github repo then travis ci will automatically detects new commits and run the test script as below.
+and create YAML file for Travis CI as below and commit in github repo then travis ci will automatically detects new commits and <br />run's the test as mentioned below.
 
 # .travis.yml
 
