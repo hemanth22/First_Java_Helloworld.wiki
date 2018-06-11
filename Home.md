@@ -24,7 +24,7 @@ After creating java program
 ![Imgbb discontinued service](https://image.ibb.co/jKwrTT/Travis_Enable_Repo.png)
 
 
-and create YAML file for Travis CI as below and commit in github repo then travis ci will automatically detects new commits and run's the test as mentioned below.
+and create YAML file for Travis CI as below and commit in github repo then travis ci will automatically detects new commits and run's the test as mentioned below and check result in travis-ci webpage.
 
 # .travis.yml
 
@@ -47,3 +47,5 @@ and create YAML file for Travis CI as below and commit in github repo then travi
 `after_script:`<br />
 `  - docker rmi $(docker images -aq)`<br />
 
+For sample helloworld java test repository visit below link
+<br />[https://github.com/hemanth22/First_Java_Helloworld](https://github.com/hemanth22/First_Java_Helloworld)
