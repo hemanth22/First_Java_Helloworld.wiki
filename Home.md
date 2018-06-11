@@ -16,26 +16,34 @@ For example i have created a HelloWorld java program.
 ###### }<br />
 ###### }<br />
 
-After creating java program and create YAML file for Travis CI
+After creating java program 
+
+1. Visit [https://travis-ci.org](https://travis-ci.org) and sign up with github account.
+1. After creating travis ci accounting using github account go to profile and click on sync account, this will Synchronise GitHub projects to Travis Ci account.
+1. After Synchronising account enable the project in travis ci as shown image below
+
+
+
+and create YAML file for Travis CI as below
 
 # .travis.yml
 
-language: bash <br />
+`language: bash `<br />
  
-services:<br />
-  - docker<br />
+`services:`<br />
+`  - docker`<br />
 
-before_script:<br />
-  - docker pull java:7<br />
+`before_script:`<br />
+`  - docker pull java:7`<br />
 
-script:<br />
+`script:`<br />
 
-  - docker run --rm -v"$PWD":/usr/src/myapp -w /usr/src/myapp java:7 javac HelloWorld.java<br />
-  - echo "Listing class files"<br />
-  - ls -la<br />
-  - echo "Output of java file"<br />
-  - docker run --rm -v"$PWD":/usr/src/myapp -w /usr/src/myapp java:7 java HelloWorld<br />
+`  - docker run --rm -v"$PWD":/usr/src/myapp -w /usr/src/myapp java:7 javac HelloWorld.java`<br />
+`  - echo "Listing class files"`<br />
+`  - ls -la`<br />
+`  - echo "Output of java file"`<br />
+`  - docker run --rm -v"$PWD":/usr/src/myapp -w /usr/src/myapp java:7 java HelloWorld`<br />
   
-after_script:<br />
-  - docker rmi $(docker images -aq)<br />
+`after_script:`<br />
+`  - docker rmi $(docker images -aq)`<br />
 
