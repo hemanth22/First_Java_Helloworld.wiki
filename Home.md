@@ -50,8 +50,3 @@ script:<br />
 after_script:<br />
   - docker rmi $(docker images -aq)<br />
 
-notifications:<br />
- slack:<br />
-   rooms:<br />
-     - nothingorganization:GN1JzklSpbMyfZVWcS05U6a0#mygitrepos<br />
-
