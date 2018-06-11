@@ -17,7 +17,7 @@ First create a repository in github and add .java program.
 
 For example i have created a HelloWorld java program.
 
-HelloWorld.java
+# HelloWorld.java
 
 ###### public class HelloWorld<br />
 ###### {<br />
@@ -29,7 +29,7 @@ HelloWorld.java
 
 After creating java program and create YAML file for Travis CI
 
-.travis.yml
+# .travis.yml
 
 language: bash <br />
  
